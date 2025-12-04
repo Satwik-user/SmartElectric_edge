@@ -1,0 +1,18 @@
+{
+  "mqtt": {
+    "broker": "localhost",
+    "port": 1883,
+    "topics": {}
+  },
+  "gpio": {
+    "relay_pins": [],
+    "sensor_pins": {}
+  },
+  "thresholds": {},
+  "database": {
+    "path": "data/energy_data.db"
+  },
+  "ai": {
+    "model_path": "models/energy_model.tflite"
+  }
+}

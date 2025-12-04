@@ -1,0 +1,5 @@
+# Python dependencies
+flask
+paho-mqtt
+tflite-runtime
+# Add other dependencies as needed
